@@ -1,0 +1,225 @@
+:root {
+    --cor-textos: #94a3b8;
+    --cor-section: #0b1220;
+}
+
+
+* {
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(180deg, #071224 0%);
+
+}
+
+header {
+    background: linear-gradient(180deg, #071224 0%);
+    color: white;
+    text-align: center;
+    padding: 1em;
+}
+
+.img-perfil {
+    width: 10%;
+    border-radius: 40%;
+}
+
+.container {
+    width: 800px;
+}
+
+.col h3 {
+    color: white;
+    font-size: 1.3rem;
+}
+
+.col p {
+    color: var(--cor-textos);
+    border-left: 3px solid rgba(255, 255, 255, 0.03);
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+    font-size: 15px;
+}
+
+
+.sobre-mim {
+    background-color: var(--cor-section);
+    border-radius: 14px;
+    padding: 18px;
+    box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+    backdrop-filter: blur(6px);
+    gap: 20px;
+    margin-top: 24px;
+    width: 780px;
+
+
+}
+
+.projetos {
+    background-color: var(--cor-section);
+    margin-top: 2rem;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+    backdrop-filter: blur(6px);
+    width: 780px;
+}
+
+.textos h3 {
+    color: white;
+    font-size: 1.3rem;
+
+}
+
+.meuprojeto {
+    border-left: 3px solid rgba(255, 255, 255, 0.03);
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+    font-size: 15px;
+}
+
+.meuprojeto a {
+    text-decoration: none;
+    color: var(--cor-textos);
+}
+
+.experi {
+    background-color: var(--cor-section);
+    margin-top: 2rem;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+    backdrop-filter: blur(6px);
+    width: 780px;
+}
+
+.experi__titulo h3 {
+    color: white;
+    font-size: 1.3rem;
+}
+
+.texto {
+    color: var(--cor-textos);
+    border-left: 3px solid rgba(255, 255, 255, 0.03);
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 8px;
+    background: linear-gradient(180deg, rgba(255, 255, 255, 0.01), transparent);
+    font-size: 15px;
+}
+
+
+.contato {
+    background-color: var(--cor-section);
+    margin-top: 2rem;
+    padding: 18px;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+    backdrop-filter: blur(6px);
+    width: 780px;
+}
+
+.contato__titulo h3 {
+    color: white;
+    font-size: 1.3rem;
+}
+
+.email__link {
+    display: flex;
+    gap: 1rem;
+    text-decoration: none;
+}
+
+
+.email__link p {
+    color: var(--cor-textos);
+    margin-top: 15px;
+
+}
+
+
+.whats {
+    display: flex;
+    gap: 1rem;
+    text-decoration: none;
+}
+
+.whats p {
+    color: var(--cor-textos);
+    margin-top: 15px;
+}
+
+footer {
+    color: var(--cor-textos);
+    text-align: center;
+    font-size: 0.8rem;
+    margin-top: 1.5rem;
+}
+
+
+
+@media (min-width: 200px) and (max-width: 768px) {
+    .img-perfil {
+        width: 30%;
+        border-radius: 40%;
+    }
+
+    .sobre-mim {
+        background-color: var(--cor-section);
+        border-radius: 14px;
+        padding: 18px;
+        box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+        backdrop-filter: blur(6px);
+        gap: 20px;
+        margin-top: 24px;
+        width: 370px;
+
+
+    }
+
+    .projetos {
+        background-color: var(--cor-section);
+        margin-top: 2rem;
+        padding: 18px;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+        backdrop-filter: blur(6px);
+        width: 370px;
+    }
+
+    .experi {
+        background-color: var(--cor-section);
+        margin-top: 2rem;
+        padding: 18px;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+        backdrop-filter: blur(6px);
+        width: 370px;
+    }
+
+    .contato {
+        background-color: var(--cor-section);
+        margin-top: 2rem;
+        padding: 18px;
+        border-radius: 14px;
+        box-shadow: 0 6px 20px rgba(2, 6, 23, 0.6);
+        backdrop-filter: blur(6px);
+        width: 370px;
+    }
+
+    footer {
+        color: var(--cor-textos);
+        width: 370px;
+        font-size: 0.7rem;
+        margin-top: 1.5rem;
+    }
+
+
+}
